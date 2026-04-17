@@ -1,14 +1,11 @@
 const ageClassifier = (age) => {
-  switch (age) {
-    case age <= 12:
-      return "child";
-    case age >= 13 && age <= 19:
-      return "child";
-    case age >= 20 && age <= 59:
-      return "adult";
-    case age >= 60:
-      return "senior";
-    default:
-      return "unknown age group";
-  }
+  console.log("age -> ", age);
+
+  if (age <= 12) return "child";
+  else if (age >= 13 && age <= 19) return "teenager";
+  else if (age >= 20 && age <= 59) return "adult";
+  else if (age >= 60) return "senior";
+  else return "unknown age group";
 };
+
+module.exports = ageClassifier;
